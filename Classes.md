@@ -26,10 +26,9 @@ public class ClassName {
 ```
 
 ## Current Classes
-Below are all the classes we have as of now:
+The classes are related to exactly what you would expect from the names. They have methods to help make code simplified and easier for the user to program. Each class must be initialized with certain parameters often related to hardware. Below are all the classes we have as of now:
 
 ### [`Chassis`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/tree/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Classes/Chassis.java)
-The class `Chassis` is used for the main chassis of the robot. It is created with parameters for each of the four motors. Once it is initialized with motors, it has methods to simplify the code per opmode or autonomous.
 
 ### [`Slide`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/tree/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Classes/Slide.java)
 
