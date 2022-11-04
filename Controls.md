@@ -1,4 +1,4 @@
-# Controller Bindings
+# Overview
 These are the bindings for gamepad 1 and gamepad 2. It is catergorized by type of gamepad input.
 
 # Gamepad 1
