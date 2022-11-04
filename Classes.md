@@ -29,9 +29,22 @@ public class ClassName {
 Below are all the classes we have as of now:
 
 ### [`Chassis`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/tree/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Classes/Chassis.java)
+The class `Chassis` is used for the main chassis of the robot. It is created with parameters for each of the four motors. Once it is initialized with motors, it has methods to simplify the code per opmode or autonomous.
 
 ### [`Slide`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/tree/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Classes/Slide.java)
 
 ### [`Arm`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/tree/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Classes/Arm.java)
 
 ### [`Claw`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/tree/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Classes/Claw.java)
+
+## Usage
+To add any of these classes to an opmode or autonomous:
+
+* Add to class as private variable 
+```java
+private ClassName ClassName;
+```
+* Assign the private variable to a new instance of the class with the proper parameters. Do this inside of `runOpMode()`.
+```java
+   ClassName = new ClassName(params); //param example would be hardwareMap.get(DcMotor.class, "slide") for the slide
+```
