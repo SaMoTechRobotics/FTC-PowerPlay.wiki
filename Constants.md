@@ -18,7 +18,7 @@ public class ConstantsName {
 }
 ```
 ## Current Constants
-Below are all the different categories of Constants:
+Below are all the different constants we have currently:
 * **Arm**
   * [`ArmRotation`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Arm/ArmRotation.java) All constants related to the rotation of the arm
 * **Chassis**
