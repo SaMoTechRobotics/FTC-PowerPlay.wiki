@@ -11,7 +11,7 @@ Our code consists of `OpModes`, `Constants`, and `Classes` to ensure a strong co
 * `OpModes` are the main part of the code that is actually run on the robot. `OpModes` bring all the different parts of the code together in a simple syntax.
 
 ## Documentation
-Below our links to more in depth documentation. You can also find Javadoc comments inside the code going into detail per variable or method.
+Below our links to the other pages in this documentation. You can also find Javadoc comments inside the code going into detail per variable or method.
 
 * [**Classes**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Classes) - Code documentation on the `Classes`
 * [**Constants**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Constants) - Code documentation on `Constants`
