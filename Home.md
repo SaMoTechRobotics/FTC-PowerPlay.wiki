@@ -12,7 +12,7 @@ Our code consists of `OpModes`, `Constants`, and `Classes` to ensure a strong co
 
 ## Documentation
 
-* [**Classes**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Classes)
-* [**Constants**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Constants)
-* [**Controls**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Controls)
-* [**Refrence**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Refrence)
+* [**Classes**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Classes) Code documentation on the `Classes`
+* [**Constants**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Constants) Code documentation on `Constants`
+* [**Controls**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Controls) Gamepad controls for the robot
+* [**Refrence**](https://github.com/SaMoTechRobotics/FTC-PowerPlay/wiki/Refrence) External libraries used
