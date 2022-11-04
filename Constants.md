@@ -18,4 +18,13 @@ public class ConstantsName {
 ```
 
 Below are all the different categories of Constants:
-* [ArmRotation](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Arm/ArmRotation.java)
+* Arm
+  * [`ArmRotation`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Arm/ArmRotation.java) All constants related to the rotation of the arm
+* Chassis
+  * [`ChassisSpeed`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Chassis/ChassisSpeed.java) All speeds for chassis
+  * [`ChassisInfo`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Chassis/ChassisInfo.java) Info related to chassis, mainly for roadrunner and mainly dimensions
+* Claw
+  * [`ClawPosition`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Claw/ClawPosition.java) Positions of claw servo when open and closed
+* Slide
+  * [`SlideHeight`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Slide/SlideHeight.java) All the heights of the slide, ex: low pole, high pole
+  * [`SlideSpeed`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Slide/SlideSpeed.java) Speeds of the slide
