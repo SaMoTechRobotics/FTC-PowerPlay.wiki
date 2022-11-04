@@ -17,7 +17,7 @@ public class ConstantsName {
    public final static int constant2 = 1.0; //finalized variable the cannot be changed in FTC Dashboard
 }
 ```
-## Categories
+## Current Constants
 Below are all the different categories of Constants:
 * **Arm**
   * [`ArmRotation`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Arm/ArmRotation.java) All constants related to the rotation of the arm
