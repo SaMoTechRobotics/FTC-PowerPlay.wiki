@@ -42,9 +42,25 @@ To add any of these classes to an opmode or autonomous:
 
 * Add to class as private variable 
 ```java
-private ClassName ClassName;
+public class ExampleDrive extends LinearOpMode {
+
+   private ClassName ClassName;
+
+   ...
 ```
 * Assign the private variable to a new instance of the class with the proper parameters. Do this inside of `runOpMode()`.
 ```java
-   ClassName = new ClassName(params); //param example would be hardwareMap.get(DcMotor.class, "slide") for the slide
+    @Override
+    public void runOpMode() throws InterruptedException {
+
+       ClassName = new ClassName(params); //param example would be hardwareMap.get(DcMotor.class, "slide") for the slide
+
+    ...
+```
+* Use methods in loop or anywhere now that the class has been initialized
+```java
+    while (opModeIsActive()) {
+       ClassName.exampleMethod(...);
+
+    ...
 ```
