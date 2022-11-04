@@ -1,1 +1,1 @@
-Welcome to the FTC-PowerPlay wiki!
+Welcome to the documentation of SaMoTech Robotics code for the FTC competition of Power Play (2022-2023).
