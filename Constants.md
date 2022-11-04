@@ -1,6 +1,7 @@
+## Overview
 There are many constants in our code making it more scalable and secure. The constants our contained in similar classes per file in the [`Constants`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/tree/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants) folder. These constants are global meaning once the robot is powered on and connected, they can be used. These constants also can be used in any file without importing due to being in the same package.
 
-The format for a constant file is:
+## Format
 ```java
 package org.firstinspires.ftc.teamcode;
 
@@ -16,7 +17,7 @@ public class ConstantsName {
    public final static int constant2 = 1.0; //finalized variable the cannot be changed in FTC Dashboard
 }
 ```
-
+## Categories
 Below are all the different categories of Constants:
 * **Arm**
   * [`ArmRotation`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Arm/ArmRotation.java) All constants related to the rotation of the arm
