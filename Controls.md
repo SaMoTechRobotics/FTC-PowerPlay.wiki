@@ -1,9 +1,9 @@
-# Overview
+## Overview
 These are the bindings for gamepad 1 and gamepad 2. It is catergorized by type of gamepad input.
 
-# Gamepad 1
-Joysticks
----
+## Gamepad 1
+
+### Joysticks
 | Joystick | Description |
 | --- | --- |
 | `Left X` | Controls strafing of chassis |
@@ -13,8 +13,7 @@ Joysticks
 | `Right Y` | Unassigned |
 | `Right Button` | Unassigned |
 
-Buttons
----
+### Buttons
 | Button | Description  |
 | --- | --- |
 | `Y` | Toggles chassis braking on zero power |
@@ -22,8 +21,7 @@ Buttons
 | `A` | Unassigned |
 | `B` | Unassigned |
 
-D-pad
----
+### D-pad
 | Button | Description
 | --- | --- |
 | `Up` | Unassigned |
@@ -31,23 +29,21 @@ D-pad
 | `Down` | Unassigned |
 | `Right` | Unassigned |
 
-Bumpers
----
+### Bumpers
 | Bumper | Description |
 | --- | --- |
 | `Left` | Max Speed |
 | `Right` | Min Speed |
 
-Triggers
----
+### Triggers
 | Trigger | Description |
 | --- | --- |
 | `Left` | Unassigned |
 | `Right` | Unassigned |
 
-# Gamepad 2
-Joysticks
----
+## Gamepad 2
+
+### Joysticks
 | Joystick | Description |
 | --- | --- |
 | `Left X` | Unassigned |
@@ -58,8 +54,7 @@ Joysticks
 | `Right Button` | Unassigned |
 
 
-Buttons
----
+### Buttons
 | Button | Description  |
 | --- | --- |
 | `Y` | Rotates arm to center |
@@ -67,8 +62,7 @@ Buttons
 | `A` | Unassigned |
 | `B` | Rotates arm 90 to right |
 
-D-pad
----
+### D-pad
 | Button | Description
 | --- | --- |
 | `Up` | Sets slide to high pole height |
@@ -76,15 +70,13 @@ D-pad
 | `Down` | Sets slide to low pole height |
 | `Right` | Sets slide to ground height |
 
-Bumpers
----
+### Bumpers
 | Bumper | Description |
 | --- | --- |
 | `Left` | Unassigned |
 | `Right` | Toggles claw open and closed |
 
-Triggers
----
+### Triggers
 | Trigger | Description |
 | --- | --- |
 | `Left` | Unassigned |
