@@ -1,5 +1,5 @@
 ## Overview
-To make a solid structure to our code and make it less repetitive and less prone to bugs, we use classes for each part of the robot.
+To structure our code and make it less repetitive and thus less prone to bugs, we use classes for each part of the robot. For example, instead of repeating generic methods for the Chassis in every file, we make a class called `Chassis` which is global and has all of the methods. The benefit to this global class means that we can edit the code more efficiently and spare risky issues due to repetition.
 
 ## Format
 ```java
@@ -24,3 +24,16 @@ public class ClassName {
 }
 
 ```
+
+## Current Classes
+Below are all the classes we have as of now:
+* **Arm**
+  * [`ArmRotation`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Arm/ArmRotation.java) All constants related to the rotation of the arm
+* **Chassis**
+  * [`ChassisSpeed`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Chassis/ChassisSpeed.java) All speeds for chassis
+  * [`ChassisInfo`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Chassis/ChassisInfo.java) Info related to chassis, mainly for roadrunner and mainly dimensions
+* **Claw**
+  * [`ClawPosition`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Claw/ClawPosition.java) Positions of claw servo when open and closed
+* **Slide**
+  * [`SlideHeight`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Slide/SlideHeight.java) All the heights of the slide, ex: low pole, high pole
+  * [`SlideSpeed`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/blob/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode/Assets/Constants/Slide/SlideSpeed.java) Speeds of the slide
