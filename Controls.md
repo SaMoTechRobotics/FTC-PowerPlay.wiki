@@ -16,7 +16,7 @@ Joysticks
 Buttons
 ---
 | Button | Description  |
-| --- | --- | --- |
+| --- | --- |
 | `Y` | Toggles chassis braking on zero power |
 | `X` | Unassigned |
 | `A` | Unassigned |
