@@ -8,7 +8,7 @@ Our code consists of `OpModes`, `Constants`, and `Classes` to ensure a strong co
 
 * `Classes` are used to simplify the backend and increase programmer efficiency.
 * `Constants` are used to make the code easily editable and configuration/tuning simple.
-* `OpModes` are the main part of the code that is actually run on the robot. `OpModes` bring all the different parts of the code together in a simple syntax.
+* `OpModes` are the main part of the code that is actually run on the robot. `OpModes` bring all the different parts of the code together in a simple syntax. There are two types of `OpModes`, `TeleOp` and `Autonomous`.
 
 ## Documentation
 Below our links to the other pages in this documentation. You can also find Javadoc comments inside the code going into detail per variable or method.
