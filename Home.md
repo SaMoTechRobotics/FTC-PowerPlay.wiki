@@ -1,6 +1,6 @@
 ## Overview
 Welcome to the documentation of SaMoTech Robotics code for the FTC competition of Power Play (2022-2023).
-All code that our team made is inside of the folder [`TeamCode`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/tree/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode).
+All code that our team made is inside of the folder [`TeamCode`](https://github.com/SaMoTechRobotics/FTC-PowerPlay/tree/main/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/drive/opmode/TeamCode). The documentation may be behind at times but should be update fairly regularly.
 
 ## Code Structure
 To make our code friendly to work with as well as scalable and secure we developed a standard structure to use. 
